@@ -1,28 +1,11 @@
 {
   "rewrites": [
-    {
-      "source": "/about",
-      "destination": "/"
-    },
-    {
-      "source": "/services",
-      "destination": "/"
-    },
-    {
-      "source": "/contact",
-      "destination": "/"
-    },
-    {
-      "source": "/privacy",
-      "destination": "/"
-    },
-    {
-      "source": "/terms",
-      "destination": "/"
-    },
-    {
-      "source": "/security",
-      "destination": "/"
-    }
+    { "source": "/about", "destination": "/" },
+    { "source": "/services", "destination": "/" },
+    { "source": "/process", "destination": "/" },
+    { "source": "/contact", "destination": "/" },
+    { "source": "/privacy", "destination": "/" },
+    { "source": "/terms", "destination": "/" },
+    { "source": "/security", "destination": "/" }
   ]
 }
