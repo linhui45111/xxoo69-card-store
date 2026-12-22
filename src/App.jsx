@@ -1,64 +1,71 @@
 import "./style.css";
 
-const services = [
-  { title: "Software Development", text: "Custom websites, internal tools, dashboards, and focused business systems.", symbol: "▣" },
-  { title: "AI Workflow Automation", text: "Practical AI workflows that reduce manual work and improve everyday operations.", symbol: "✦" },
-  { title: "Cloud Infrastructure", text: "Reliable domain, DNS, email, hosting, deployment, and security setup.", symbol: "●" },
-  { title: "Technical Consulting", text: "Clear technical direction for integrations, product setup, and improvement.", symbol: "◇" },
-];
+const copy = {
+  en: {
+    nav: ["About", "Services", "Process", "Contact"],
+    language: "Language",
+    english: "English",
+    japanese: "日本語",
+    start: "Start a Project",
+    send: "Send an email",
+    logoTech: "Tech",
+    footerBlurb: "Practical technology solutions for lasting business momentum.",
+    navigate: "Navigate",
+    servicesHeading: "Services",
+    getInTouch: "Get in touch",
+    copyright: "© 2026 HSHB Tech. All rights reserved.",
+    home: {
+      eyebrow: "Independent technology partner",
+      title: "Technology that moves your business forward.",
+      text: "We design and build practical technology solutions, from custom software to AI workflows and cloud infrastructure, that create real business momentum.",
+      capLabel: "01 / Our capabilities",
+      capTitle: "Useful technology, clearly delivered.",
+      capText: "We turn complex challenges into reliable, scalable solutions that help your business move faster and operate with confidence.",
+      workLabel: "02 / Selected work",
+      workTitle: "From first idea to working system.",
+      workText: "Every project is shaped around a clear business goal and a useful result.",
+      processLabel: "03 / Our process",
+      processTitle: "A clear path from idea to lasting value.",
+      processText: "Simple, collaborative, and focused on getting to a useful outcome.",
+      ctaLabel: "04 / Start a conversation",
+      ctaTitle: "Let’s build what’s next together.",
+      ctaText: "Tell us what you want to build, automate, or improve.",
+      learn: "Learn more",
+      discuss: "Discuss a project",
+      work: ["Operations Workflow Automation", "AI-assisted workflows that reduce repetitive work and give teams more time for important decisions.", "Scalable Cloud Platform", "A dependable cloud foundation that supports a growing digital product and its next phase."]
+    },
+    about: { label: "About HSHB Tech", title: "A technology partner focused on real business impact.", text: "HSHB Tech is an independent technology partner helping small businesses and professional teams build practical digital systems, automate work, and move forward with confidence.", mission: "Our mission", missionTitle: "Make technology clear, useful, and ready for real life.", missionText: "We believe good technology should reduce friction. Our work connects thoughtful design with dependable implementation, so teams can spend less time fighting tools and more time moving their business forward.", values: "Our values", valueItems: [["Impact", "Deliver measurable business results."], ["Partnership", "Work closely, with transparency and trust."], ["Quality", "Build reliable, scalable, and future-ready solutions."], ["Simplicity", "Make complex technology clear and practical."]] },
+    services: { label: "Services", title: "End-to-end technology services for modern businesses.", text: "A focused set of services to help you build, automate, scale, and get more value from your technology.", talk: "Talk about this service" },
+    process: { label: "Process", title: "A clear path from idea to lasting business value.", text: "A simple, collaborative process that keeps your goals, users, and business results at the center from start to finish." },
+    contact: { label: "Contact", title: "Let’s build what’s next together.", text: "Have a project in mind or a question about our services? Get in touch and we will help you find the next practical step.", start: "Start a conversation", detailsTitle: "Tell us where you want to go.", detailsText: "For general inquiries, support, or business discussions, contact us through an official HSHB Tech address.", name: "Name", company: "Company", email: "Email", message: "Message", namePlaceholder: "Your name", companyPlaceholder: "Company name", emailPlaceholder: "you@example.com", messagePlaceholder: "Tell us briefly about your project", sendMessage: "Send Message" },
+    steps: [["01", "Discover", "We clarify your goals, audience, and the business problem to solve."], ["02", "Design", "We turn the direction into a clear structure, visual system, and practical plan."], ["03", "Build", "We develop, test, and refine the website, workflow, or system."], ["04", "Support", "We help you launch confidently and keep the solution useful over time."]],
+    serviceItems: [["Software Development", "Custom websites, internal tools, dashboards, and focused business systems.", "▣"], ["AI Workflow Automation", "Practical AI workflows that reduce manual work and improve everyday operations.", "✦"], ["Cloud Infrastructure", "Reliable domain, DNS, email, hosting, deployment, and security setup.", "●"], ["Technical Consulting", "Clear technical direction for integrations, product setup, and improvement.", "◇"]]
+  },
+  ja: {
+    nav: ["会社情報", "サービス", "プロセス", "お問い合わせ"], language: "Language", english: "English", japanese: "日本語", start: "プロジェクトを始める", send: "メールを送る", logoTech: "Tech", footerBlurb: "長く続くビジネスの成長を支える、実用的なテクノロジーソリューション。", navigate: "ナビゲーション", servicesHeading: "サービス", getInTouch: "お問い合わせ", copyright: "© 2026 HSHB Tech. All rights reserved.",
+    home: { eyebrow: "独立系テクノロジーパートナー", title: "ビジネスを前進させるテクノロジー。", text: "カスタムソフトウェアからAIワークフロー、クラウド基盤まで、ビジネスに確かな前進をもたらす実用的なソリューションを設計・構築します。", capLabel: "01 / 私たちの強み", capTitle: "価値あるテクノロジーを、明確に届ける。", capText: "複雑な課題を信頼性と拡張性のあるソリューションに変え、ビジネスをより速く、確実に動かします。", workLabel: "02 / 実績", workTitle: "最初のアイデアから、動くシステムへ。", workText: "すべてのプロジェクトを、明確なビジネス目標と実用的な成果に合わせて設計します。", processLabel: "03 / 私たちのプロセス", processTitle: "アイデアを持続的な価値へつなぐ道筋。", processText: "シンプルで協働的。役に立つ成果に集中します。", ctaLabel: "04 / ご相談ください", ctaTitle: "次の一歩を、一緒に形にしましょう。", ctaText: "作りたいもの、改善したい業務についてお聞かせください。", learn: "詳しく見る", discuss: "プロジェクトを相談する", work: ["業務ワークフローの自動化", "AIを活用して反復作業を減らし、チームが重要な判断に集中できる環境をつくります。", "拡張可能なクラウド基盤", "成長するデジタルプロダクトと次の段階を支える、信頼できるクラウド基盤を構築します。"] },
+    about: { label: "HSHB Techについて", title: "本当のビジネス成果に向き合うテクノロジーパートナー。", text: "HSHB Techは、中小企業や専門チームが実用的なデジタルシステムを構築し、業務を自動化し、自信を持って前進できるよう支援する独立系テクノロジーパートナーです。", mission: "私たちの使命", missionTitle: "テクノロジーを明確で便利なものにし、現実の仕事で使える形にする。", missionText: "良いテクノロジーは、日々の摩擦を減らすべきだと考えています。考え抜いた設計と確かな実装をつなぎ、チームがツールに悩む時間を減らし、ビジネスを前進させられるようにします。", values: "私たちの価値観", valueItems: [["成果", "測定可能なビジネス成果を届けます。"], ["協働", "透明性と信頼を大切に、密に連携します。"], ["品質", "信頼性と拡張性のある将来に備えたソリューションを構築します。"], ["シンプルさ", "複雑なテクノロジーを明確で実用的にします。"]] },
+    services: { label: "サービス", title: "現代のビジネスに向けた、エンドツーエンドのテクノロジーサービス。", text: "構築、自動化、拡張、そしてテクノロジーの価値向上を支援する、 focused なサービスを提供します。", talk: "このサービスについて相談する" },
+    process: { label: "プロセス", title: "アイデアから持続的なビジネス価値までの明確な道筋。", text: "目標、ユーザー、ビジネス成果を最初から最後まで中心に置く、シンプルで協働的なプロセスです。" },
+    contact: { label: "お問い合わせ", title: "次の一歩を、一緒に形にしましょう。", text: "プロジェクトの相談やサービスについての質問があれば、お気軽にご連絡ください。次の実用的なステップをご案内します。", start: "ご相談を始める", detailsTitle: "目指す方向をお聞かせください。", detailsText: "一般的なお問い合わせ、サポート、ビジネスのご相談は、HSHB Techの公式メールアドレスまでご連絡ください。", name: "お名前", company: "会社名", email: "メールアドレス", message: "メッセージ", namePlaceholder: "お名前", companyPlaceholder: "会社名", emailPlaceholder: "you@example.com", messagePlaceholder: "プロジェクトについて簡単にお聞かせください", sendMessage: "メッセージを送信" },
+    steps: [["01", "発見", "目標、対象者、解決したいビジネス課題を明確にします。"], ["02", "設計", "方向性を明確な構成、ビジュアル、実行計画に落とし込みます。"], ["03", "構築", "ウェブサイト、ワークフロー、システムを開発・テスト・改善します。"], ["04", "サポート", "安心して公開できるよう支援し、その後も役立つ状態を保ちます。"]],
+    serviceItems: [["ソフトウェア開発", "カスタムウェブサイト、社内ツール、ダッシュボード、業務システムを構築します。", "▣"], ["AIワークフロー自動化", "手作業を減らし、日々の業務を改善する実用的なAIワークフローを作ります。", "✦"], ["クラウド基盤", "ドメイン、DNS、メール、ホスティング、デプロイ、セキュリティを整備します。", "●"], ["テクニカルコンサルティング", "連携、プロダクト設定、改善に向けた明確な技術方針を提案します。", "◇"]]
+  }
+};
 
-const steps = [
-  ["01", "Discover", "We clarify your goals, audience, and the business problem to solve."],
-  ["02", "Design", "We turn the direction into a clear structure, visual system, and practical plan."],
-  ["03", "Build", "We develop, test, and refine the website, workflow, or system."],
-  ["04", "Support", "We help you launch confidently and keep the solution useful over time."],
-];
-
-function Logo() {
-  return <a className="logo" href="/"><span className="logo-mark">H</span><span>HSHB <b>Tech</b></span></a>;
-}
-
-function Header() {
-  const current = window.location.pathname.replace(/\/+$/, "") || "/";
-  const links = [["About", "/about"], ["Services", "/services"], ["Process", "/process"], ["Contact", "/contact"]];
-  return <header className="header"><Logo /><nav>{links.map(([label, href]) => <a className={current === href ? "active" : ""} href={href} key={href}>{label}</a>)}</nav><a className="button button-small" href="/contact">Start a Project <span>↗</span></a></header>;
-}
-
-function Graphic({ className = "" }) {
-  return <div className={`graphic ${className}`} aria-hidden="true"><i className="graphic-circle" /><i className="graphic-semicircle" /><i className="graphic-rectangle" /></div>;
-}
-
-function Footer() {
-  return <footer className="footer"><div className="footer-top"><div><Logo /><p>Practical technology solutions for lasting business momentum.</p></div><div className="footer-links"><div><b>Navigate</b><a href="/about">About</a><a href="/services">Services</a><a href="/process">Process</a><a href="/contact">Contact</a></div><div><b>Services</b><span>Software Development</span><span>AI Workflow Automation</span><span>Cloud Infrastructure</span><span>Technical Consulting</span></div><div><b>Get in touch</b><a href="mailto:contact@hshbtech.com">contact@hshbtech.com</a><a href="mailto:support@hshbtech.com">support@hshbtech.com</a></div></div></div><div className="copyright"><span>© 2026 HSHB Tech. All rights reserved.</span><span>Privacy&nbsp; · &nbsp;Terms</span></div></footer>;
-}
-
-function PageIntro({ label, title, text }) {
-  return <section className="page-intro"><span className="eyebrow">{label}</span><h1>{title}</h1><p>{text}</p></section>;
-}
-
-function Home() {
-  return <>
-    <section className="hero"><div className="hero-copy"><span className="eyebrow">Independent technology partner</span><h1>Technology that moves your business forward.</h1><p>We design and build practical technology solutions, from custom software to AI workflows and cloud infrastructure, that create real business momentum.</p><a className="button" href="/contact">Start a Project <span>→</span></a></div><Graphic /></section>
-    <section className="service-strip">{services.map((service) => <span key={service.title}>{service.title}</span>)}</section>
-    <section className="section capabilities"><div className="section-label">01 / Our capabilities</div><div className="section-heading"><h2>Useful technology, clearly delivered.</h2><p>We turn complex challenges into reliable, scalable solutions that help your business move faster and operate with confidence.</p></div><div className="capability-grid">{services.map((service) => <article className="capability" key={service.title}><span className="symbol">{service.symbol}</span><h3>{service.title}</h3><p>{service.text}</p><a href="/services">Learn more&nbsp; →</a></article>)}</div></section>
-    <section className="section work"><div className="section-label">02 / Selected work</div><div className="section-heading"><h2>From first idea to working system.</h2><p>Every project is shaped around a clear business goal and a useful result.</p></div><div className="work-grid"><article><span>01</span><h3>Operations Workflow Automation</h3><p>AI-assisted workflows that reduce repetitive work and give teams more time for important decisions.</p><a href="/contact">Discuss a project&nbsp; →</a></article><article><span>02</span><h3>Scalable Cloud Platform</h3><p>A dependable cloud foundation that supports a growing digital product and its next phase.</p><a href="/contact">Discuss a project&nbsp; →</a></article></div></section>
-    <section className="section process-preview"><div className="section-label">03 / Our process</div><div className="section-heading"><h2>A clear path from idea to lasting value.</h2><p>Simple, collaborative, and focused on getting to a useful outcome.</p></div><Steps /></section>
-    <section className="cta"><div><span className="section-label">04 / Start a conversation</span><h2>Let’s build what’s next together.</h2><p>Tell us what you want to build, automate, or improve.</p></div><a className="button" href="/contact">Get in touch <span>↗</span></a></section>
-  </>;
-}
-
-function Steps() { return <div className="steps">{steps.map(([number, title, text]) => <article key={number}><span className="step-number">{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div>; }
-
-function About() { return <><PageIntro label="About HSHB Tech" title="A technology partner focused on real business impact." text="HSHB Tech is an independent technology partner helping small businesses and professional teams build practical digital systems, automate work, and move forward with confidence." /><section className="section two-column"><article className="panel"><span className="section-label">Our mission</span><h2>Make technology clear, useful, and ready for real life.</h2><p>We believe good technology should reduce friction. Our work connects thoughtful design with dependable implementation, so teams can spend less time fighting tools and more time moving their business forward.</p></article><article className="panel values"><span className="section-label">Our values</span><div><b>Impact</b><span>Deliver measurable business results.</span></div><div><b>Partnership</b><span>Work closely, with transparency and trust.</span></div><div><b>Quality</b><span>Build reliable, scalable, and future-ready solutions.</span></div><div><b>Simplicity</b><span>Make complex technology clear and practical.</span></div></article></section></>; }
-
-function Services() { return <><PageIntro label="Services" title="End-to-end technology services for modern businesses." text="A focused set of services to help you build, automate, scale, and get more value from your technology." /><section className="section service-page-grid">{services.map((service) => <article className="service-large" key={service.title}><span className="symbol">{service.symbol}</span><h2>{service.title}</h2><p>{service.text}</p><a href="/contact">Talk about this service&nbsp; →</a></article>)}</section></>; }
-
-function Process() { return <><PageIntro label="Process" title="A clear path from idea to lasting business value." text="A simple, collaborative process that keeps your goals, users, and business results at the center from start to finish." /><section className="section process-page"><Graphic className="graphic-small" /><Steps /></section></>; }
-
-function Contact() { return <><PageIntro label="Contact" title="Let’s build what’s next together." text="Have a project in mind or a question about our services? Get in touch and we will help you find the next practical step." /><section className="section contact-layout"><div className="contact-details"><span className="section-label">Start a conversation</span><h2>Tell us where you want to go.</h2><p>For general inquiries, support, or business discussions, contact us through an official HSHB Tech address.</p><a className="email" href="mailto:contact@hshbtech.com">contact@hshbtech.com</a><a className="button" href="mailto:contact@hshbtech.com">Send an email <span>↗</span></a></div><form className="contact-form" onSubmit={(event) => event.preventDefault()}><label>Name<input placeholder="Your name" /></label><label>Company<input placeholder="Company name" /></label><label>Email<input type="email" placeholder="you@example.com" /></label><label>Message<textarea rows="5" placeholder="Tell us briefly about your project" /></label><button className="button" type="submit">Send Message <span>↗</span></button></form></section></>; }
-
+function getLanguage() { return new URLSearchParams(window.location.search).get("lang") === "ja" ? "ja" : "en"; }
+function langUrl(path, language) { return language === "ja" ? `${path}?lang=ja` : path; }
+function Logo({ t }) { return <a className="logo" href={langUrl("/", getLanguage())}><span className="logo-mark">H</span><span>HSHB <b>{t.logoTech}</b></span></a>; }
+function Header() { const language = getLanguage(); const t = copy[language]; const current = window.location.pathname.replace(/\/+$/, "") || "/"; const links = [[t.nav[0], "/about"], [t.nav[1], "/services"], [t.nav[2], "/process"], [t.nav[3], "/contact"]]; return <header className="header"><Logo t={t} /><nav>{links.map(([label, href]) => <a className={current === href ? "active" : ""} href={langUrl(href, language)} key={href}>{label}</a>)}</nav><div className="header-actions"><details className="language-menu"><summary>{t.language} <span>⌄</span></summary><div className="language-dropdown"><a href={langUrl(current, "en")}>{t.english}</a><a href={langUrl(current, "ja")}>{t.japanese}</a></div></details><a className="button button-small" href={langUrl("/contact", language)}>{t.start} <span>↗</span></a></div></header>; }
+function Graphic({ className = "" }) { return <div className={`graphic ${className}`} aria-hidden="true"><i className="graphic-circle" /><i className="graphic-semicircle" /><i className="graphic-rectangle" /></div>; }
+function Footer() { const language = getLanguage(); const t = copy[language]; return <footer className="footer"><div className="footer-top"><div><Logo t={t} /><p>{t.footerBlurb}</p></div><div className="footer-links"><div><b>{t.navigate}</b>{[[t.nav[0], "/about"], [t.nav[1], "/services"], [t.nav[2], "/process"], [t.nav[3], "/contact"]].map(([label, href]) => <a href={langUrl(href, language)} key={href}>{label}</a>)}</div><div><b>{t.servicesHeading}</b>{t.serviceItems.map(([title]) => <span key={title}>{title}</span>)}</div><div><b>{t.getInTouch}</b><a href="mailto:contact@hshbtech.com">contact@hshbtech.com</a><a href="mailto:support@hshbtech.com">support@hshbtech.com</a></div></div></div><div className="copyright"><span>{t.copyright}</span><span>Privacy&nbsp; · &nbsp;Terms</span></div></footer>; }
+function PageIntro({ label, title, text }) { return <section className="page-intro"><span className="eyebrow">{label}</span><h1>{title}</h1><p>{text}</p></section>; }
+function Steps() { const t = copy[getLanguage()]; return <div className="steps">{t.steps.map(([number, title, text]) => <article key={number}><span className="step-number">{number}</span><h3>{title}</h3><p>{text}</p></article>)}</div>; }
+function Home() { const language = getLanguage(); const t = copy[language]; const items = t.serviceItems; return <><section className="hero"><div className="hero-copy"><span className="eyebrow">{t.home.eyebrow}</span><h1>{t.home.title}</h1><p>{t.home.text}</p><a className="button" href={langUrl("/contact", language)}>{t.start} <span>→</span></a></div><Graphic /></section><section className="service-strip">{items.map(([title]) => <span key={title}>{title}</span>)}</section><section className="section capabilities"><div className="section-label">{t.home.capLabel}</div><div className="section-heading"><h2>{t.home.capTitle}</h2><p>{t.home.capText}</p></div><div className="capability-grid">{items.map(([title, text, symbol]) => <article className="capability" key={title}><span className="symbol">{symbol}</span><h3>{title}</h3><p>{text}</p><a href={langUrl("/services", language)}>{t.home.learn}&nbsp; →</a></article>)}</div></section><section className="section work"><div className="section-label">{t.home.workLabel}</div><div className="section-heading"><h2>{t.home.workTitle}</h2><p>{t.home.workText}</p></div><div className="work-grid"><article><span>01</span><h3>{t.home.work[0]}</h3><p>{t.home.work[1]}</p><a href={langUrl("/contact", language)}>{t.home.discuss}&nbsp; →</a></article><article><span>02</span><h3>{t.home.work[2]}</h3><p>{t.home.work[3]}</p><a href={langUrl("/contact", language)}>{t.home.discuss}&nbsp; →</a></article></div></section><section className="section process-preview"><div className="section-label">{t.home.processLabel}</div><div className="section-heading"><h2>{t.home.processTitle}</h2><p>{t.home.processText}</p></div><Steps /></section><section className="cta"><div><span className="section-label">{t.home.ctaLabel}</span><h2>{t.home.ctaTitle}</h2><p>{t.home.ctaText}</p></div><a className="button" href={langUrl("/contact", language)}>{t.getInTouch} <span>↗</span></a></section></>; }
+function About() { const t = copy[getLanguage()]; return <><PageIntro label={t.about.label} title={t.about.title} text={t.about.text} /><section className="section two-column"><article className="panel"><span className="section-label">{t.about.mission}</span><h2>{t.about.missionTitle}</h2><p>{t.about.missionText}</p></article><article className="panel values"><span className="section-label">{t.about.values}</span>{t.about.valueItems.map(([title, text]) => <div key={title}><b>{title}</b><span>{text}</span></div>)}</article></section></>; }
+function Services() { const language = getLanguage(); const t = copy[language]; return <><PageIntro label={t.services.label} title={t.services.title} text={t.services.text} /><section className="section service-page-grid">{t.serviceItems.map(([title, text, symbol]) => <article className="service-large" key={title}><span className="symbol">{symbol}</span><h2>{title}</h2><p>{text}</p><a href={langUrl("/contact", language)}>{t.services.talk}&nbsp; →</a></article>)}</section></>; }
+function Process() { const t = copy[getLanguage()]; return <><PageIntro label={t.process.label} title={t.process.title} text={t.process.text} /><section className="section process-page"><Graphic className="graphic-small" /><Steps /></section></>; }
+function Contact() { const language = getLanguage(); const t = copy[language]; return <><PageIntro label={t.contact.label} title={t.contact.title} text={t.contact.text} /><section className="section contact-layout"><div className="contact-details"><span className="section-label">{t.contact.start}</span><h2>{t.contact.detailsTitle}</h2><p>{t.contact.detailsText}</p><a className="email" href="mailto:contact@hshbtech.com">contact@hshbtech.com</a><a className="button" href="mailto:contact@hshbtech.com">{t.send} <span>↗</span></a></div><form className="contact-form" onSubmit={(event) => event.preventDefault()}><label>{t.contact.name}<input placeholder={t.contact.namePlaceholder} /></label><label>{t.contact.company}<input placeholder={t.contact.companyPlaceholder} /></label><label>{t.contact.email}<input type="email" placeholder={t.contact.emailPlaceholder} /></label><label>{t.contact.message}<textarea rows="5" placeholder={t.contact.messagePlaceholder} /></label><button className="button" type="submit">{t.contact.sendMessage} <span>↗</span></button></form></section></>; }
 function Legal({ title }) { return <><PageIntro label={title} title={title} text="This page contains the current HSHB Tech website information." /><section className="section legal"><article className="panel"><h2>{title}</h2><p>For questions about this website, please contact contact@hshbtech.com.</p></article></section></>; }
-
 function App() { const path = window.location.pathname.replace(/\/+$/, "") || "/"; const pages = { "/": <Home />, "/about": <About />, "/services": <Services />, "/process": <Process />, "/contact": <Contact />, "/privacy": <Legal title="Privacy Policy" />, "/terms": <Legal title="Terms" />, "/security": <Legal title="Security" /> }; return <div className="app"><Header /><main>{pages[path] || <Home />}</main><Footer /></div>; }
-
 export default App;
