@@ -1,5 +1,4 @@
-<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="10" y="10" width="76" height="76" rx="22" fill="#07111F"/>
-  <path d="M48 14L77.445 31V65L48 82L18.555 65V31L48 14Z" stroke="#35E5FF" stroke-width="6"/>
-  <path d="M33 31V65M63 31V65M33 48H63" stroke="#2B8CFF" stroke-width="8" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HSHB Tech">
+  <circle cx="32" cy="32" r="29" fill="none" stroke="#111111" stroke-width="4"/>
+  <text x="32" y="32" text-anchor="middle" dominant-baseline="central" fill="#111111" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="800">H</text>
 </svg>
